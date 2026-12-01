@@ -1,4 +1,14 @@
-This is a fork of LibreOffice's libcdr with fixes made for the CorelDRAW
+ARCHIVED: this fork is no longer maintained. LibreOffice's libcdr took most
+of its changes in November 2026, so the fork has no reason to exist any more.
+Use upstream libcdr (https://git.libreoffice.org/libcdr, mirrored at
+https://github.com/LibreOffice/libcdr): the iconv code is there as
+./configure --without-icu, and libcdr-fixes.md as docs/cdr-format-notes.md.
+The three changes not upstream yet (fountain fills' angle in the object's box
+and CorelDRAW X7's fill matrix, the CMYK profile with C linkage, '.' as the
+decimal point of the numbers in SVG text) live on as patches to upstream
+libcdr in nitroview's repository, jpeg-nitro/patches/libcdr/.
+
+This was a fork of LibreOffice's libcdr with fixes made for the CorelDRAW
 support of nitroview (https://github.com/gereoffy/jpeg-nitro), one commit
 each (see git log since aaa57df): open paths not filled, text rotation,
 horizontal stretch and bold, CMYK100 colours, hidden layers skipped, symbol
